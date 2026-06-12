@@ -53,10 +53,10 @@ function Sparkle({ x, y, size, delay, duration }) {
 }
 
 const nailCards = [
-  { gradient: 'linear-gradient(135deg, #F5D7E3, #E9D5FF, #C084FC)', label: 'Chrome Pink' },
-  { gradient: 'linear-gradient(135deg, #1a0a2e, #3d1a7a, #7c3aed)', label: 'Dark Purple' },
-  { gradient: 'linear-gradient(135deg, #0f172a, #7f1d1d, #F5D7E3)', label: 'Burgundy Glam' },
-  { gradient: 'linear-gradient(135deg, #F4EDE4, #F5D7E3, #fbbf24)', label: 'Nude & Gold' },
+  { gradient: 'linear-gradient(135deg, #F5D7E3, #E9D5FF, #C084FC)', label: 'Chrome Pink', src: 'https://images.unsplash.com/photo-1610992015836-7c249d75782d?w=200&h=260&fit=crop&q=80' },
+  { gradient: 'linear-gradient(135deg, #1a0a2e, #3d1a7a, #7c3aed)', label: 'Dark Purple', src: 'https://images.unsplash.com/photo-1641814250010-9887d86eedfd?w=200&h=260&fit=crop&q=80' },
+  { gradient: 'linear-gradient(135deg, #0f172a, #7f1d1d, #F5D7E3)', label: 'Burgundy Glam', src: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?w=200&h=260&fit=crop&q=80' },
+  { gradient: 'linear-gradient(135deg, #F4EDE4, #F5D7E3, #fbbf24)', label: 'Nude & Gold', src: 'https://images.unsplash.com/photo-1571290274554-6a2eaa771e5f?w=200&h=260&fit=crop&q=80' },
 ];
 
 export default function Hero() {
@@ -80,7 +80,7 @@ export default function Hero() {
             height: '55vw',
             left: '-15vw',
             top: '-10vw',
-            background: 'radial-gradient(circle, rgba(245,215,227,0.09) 0%, rgba(245,215,227,0.03) 50%, transparent 70%)',
+            background: 'radial-gradient(circle, rgba(245,215,227,0.16) 0%, rgba(245,215,227,0.06) 50%, transparent 70%)',
             animation: 'orbMove1 16s ease-in-out infinite',
           }}
         />
@@ -91,7 +91,7 @@ export default function Hero() {
             height: '60vw',
             right: '-20vw',
             top: '10vw',
-            background: 'radial-gradient(circle, rgba(192,132,252,0.11) 0%, rgba(192,132,252,0.04) 50%, transparent 70%)',
+            background: 'radial-gradient(circle, rgba(192,132,252,0.18) 0%, rgba(192,132,252,0.07) 50%, transparent 70%)',
             animation: 'orbMove2 20s ease-in-out infinite',
           }}
         />
@@ -102,8 +102,20 @@ export default function Hero() {
             height: '40vw',
             left: '30vw',
             bottom: '0',
-            background: 'radial-gradient(circle, rgba(233,213,255,0.08) 0%, rgba(233,213,255,0.02) 50%, transparent 70%)',
+            background: 'radial-gradient(circle, rgba(245,215,227,0.12) 0%, rgba(233,213,255,0.05) 50%, transparent 70%)',
             animation: 'orbMove3 14s ease-in-out infinite',
+          }}
+        />
+        {/* Pink blush wash — bottom left */}
+        <div
+          className="absolute rounded-full"
+          style={{
+            width: '35vw',
+            height: '35vw',
+            left: '5vw',
+            bottom: '10vh',
+            background: 'radial-gradient(circle, rgba(245,215,227,0.1) 0%, transparent 65%)',
+            filter: 'blur(30px)',
           }}
         />
         {/* Subtle grid */}
@@ -114,6 +126,36 @@ export default function Hero() {
             backgroundSize: '60px 60px',
           }}
         />
+        {/* Abstract decorative ring — bottom right */}
+        <div
+          className="absolute pointer-events-none abstract-spin"
+          style={{
+            width: '38vw',
+            height: '38vw',
+            right: '-8vw',
+            bottom: '-8vw',
+          }}
+        >
+          <svg viewBox="0 0 200 200" fill="none" style={{ width: '100%', height: '100%', opacity: 0.06 }}>
+            <circle cx="100" cy="100" r="95" stroke="#F5D7E3" strokeWidth="1"/>
+            <circle cx="100" cy="100" r="78" stroke="#C084FC" strokeWidth="0.5" strokeDasharray="4 6"/>
+            <circle cx="100" cy="100" r="60" stroke="#F5D7E3" strokeWidth="0.5"/>
+            <path d="M100 5 L105 95 L195 100 L105 105 L100 195 L95 105 L5 100 L95 95 Z" stroke="#F5D7E3" strokeWidth="0.5" opacity="0.5"/>
+          </svg>
+        </div>
+        {/* Abstract petal cluster — top left */}
+        <div
+          className="absolute pointer-events-none"
+          style={{ left: '2vw', top: '15vh', width: '18vw', height: '18vw', opacity: 0.05 }}
+        >
+          <svg viewBox="0 0 120 120" fill="none" style={{ width: '100%', height: '100%' }}>
+            <ellipse cx="60" cy="30" rx="12" ry="24" stroke="#F5D7E3" strokeWidth="1.2" transform="rotate(0 60 60)"/>
+            <ellipse cx="60" cy="30" rx="12" ry="24" stroke="#C084FC" strokeWidth="1.2" transform="rotate(45 60 60)"/>
+            <ellipse cx="60" cy="30" rx="12" ry="24" stroke="#F5D7E3" strokeWidth="1.2" transform="rotate(90 60 60)"/>
+            <ellipse cx="60" cy="30" rx="12" ry="24" stroke="#C084FC" strokeWidth="1.2" transform="rotate(135 60 60)"/>
+            <circle cx="60" cy="60" r="8" stroke="#F5D7E3" strokeWidth="1.2"/>
+          </svg>
+        </div>
       </div>
 
       {/* Floating sparkles */}
@@ -230,6 +272,15 @@ export default function Hero() {
               }}
               whileHover={{ scale: 1.08, y: -8 }}
             >
+              {card.src && (
+                <img
+                  src={card.src}
+                  alt={card.label}
+                  className="absolute inset-0 w-full h-full object-cover"
+                  loading="lazy"
+                  onError={(e) => { e.target.style.display = 'none'; }}
+                />
+              )}
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
               <div className="absolute bottom-2 left-0 right-0 text-center">
                 <span className="text-xs text-white/70 font-medium">{card.label}</span>

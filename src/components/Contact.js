@@ -79,15 +79,35 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="relative py-28 px-6 overflow-hidden" style={{ background: '#0d0d11' }}>
-      {/* Orbs */}
+    <section id="contact" className="relative py-28 px-6 overflow-hidden" style={{ background: '#110e1b' }}>
+      {/* Pink blush orb — bottom right */}
       <div
-        className="absolute bottom-0 right-0 w-80 h-80 pointer-events-none"
+        className="absolute bottom-0 right-0 w-96 h-96 pointer-events-none"
         style={{
-          background: 'radial-gradient(circle, rgba(245,215,227,0.08) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(245,215,227,0.1) 0%, transparent 70%)',
           filter: 'blur(60px)',
         }}
       />
+      {/* Purple orb — top left */}
+      <div
+        className="absolute top-0 left-0 w-80 h-80 pointer-events-none"
+        style={{
+          background: 'radial-gradient(circle, rgba(192,132,252,0.08) 0%, transparent 70%)',
+          filter: 'blur(50px)',
+        }}
+      />
+      {/* Abstract ring decoration — top right */}
+      <div
+        className="absolute top-10 right-10 pointer-events-none abstract-spin"
+        style={{ width: '160px', height: '160px', opacity: 0.05 }}
+      >
+        <svg viewBox="0 0 160 160" fill="none" style={{ width: '100%', height: '100%' }}>
+          <circle cx="80" cy="80" r="75" stroke="#F5D7E3" strokeWidth="1"/>
+          <circle cx="80" cy="80" r="58" stroke="#C084FC" strokeWidth="0.7" strokeDasharray="4 5"/>
+          <circle cx="80" cy="80" r="40" stroke="#F5D7E3" strokeWidth="0.5"/>
+          <path d="M80 5L83 77L155 80L83 83L80 155L77 83L5 80L77 77Z" stroke="#F5D7E3" strokeWidth="0.6" opacity="0.5"/>
+        </svg>
+      </div>
 
       <div className="max-w-7xl mx-auto">
         {/* Header */}
@@ -144,7 +164,16 @@ export default function Contact() {
                   animate={{ opacity: 1, scale: 1 }}
                   className="text-center py-8"
                 >
-                  <div className="text-5xl mb-4">💌</div>
+                  <div className="mb-4 flex justify-center">
+                    <svg className="w-12 h-12" viewBox="0 0 48 48" fill="none">
+                      <rect x="4" y="10" width="40" height="28" rx="5" stroke="#F5D7E3" strokeWidth="1.8"/>
+                      <path d="M4 15L24 27L44 15" stroke="#C084FC" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M4 38L17 26" stroke="#F5D7E3" strokeWidth="1.3" strokeLinecap="round" opacity="0.4"/>
+                      <path d="M44 38L31 26" stroke="#F5D7E3" strokeWidth="1.3" strokeLinecap="round" opacity="0.4"/>
+                      <circle cx="36" cy="14" r="7" fill="#1d1022"/>
+                      <path d="M32 14l2.5 2.5L39 11" stroke="#C084FC" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
                   <h3 className="text-xl font-semibold text-white mb-2">Message Sent!</h3>
                   <p className="text-muted-gray text-sm">
                     I&apos;ll get back to you within 24 hours. Check your DMs too!
@@ -212,8 +241,29 @@ export default function Contact() {
             {/* Quick contact */}
             <div className="mt-6 grid grid-cols-2 gap-3">
               {[
-                { icon: '📸', label: 'Instagram DM', sub: '@glossbymia', href: '#' },
-                { icon: '🎵', label: 'TikTok', sub: '@glossbymia', href: '#' },
+                {
+                  icon: (
+                    <svg className="w-5 h-5 text-soft-pink" viewBox="0 0 24 24" fill="none">
+                      <rect x="3" y="4.5" width="18" height="15" rx="4" stroke="currentColor" strokeWidth="1.4"/>
+                      <circle cx="12" cy="12" r="4.2" stroke="currentColor" strokeWidth="1.3"/>
+                      <circle cx="12" cy="12" r="1.8" fill="currentColor" opacity="0.35"/>
+                      <circle cx="17.5" cy="7.5" r="1.1" fill="currentColor"/>
+                      <path d="M7 4.5V3" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" opacity="0.5"/>
+                      <path d="M17 4.5V3" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" opacity="0.5"/>
+                    </svg>
+                  ),
+                  label: 'Instagram DM', sub: '@glossbymia', href: '#',
+                },
+                {
+                  icon: (
+                    <svg className="w-5 h-5 text-glossy-purple" viewBox="0 0 24 24" fill="none">
+                      <circle cx="8.5" cy="18" r="3.5" stroke="currentColor" strokeWidth="1.3"/>
+                      <path d="M12 4.5v11" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
+                      <path d="M12 4.5c2 0 5 1.2 5 4.2" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
+                    </svg>
+                  ),
+                  label: 'TikTok', sub: '@glossbymia', href: '#',
+                },
               ].map((c, i) => (
                 <motion.a
                   key={i}
@@ -230,7 +280,7 @@ export default function Contact() {
                   }}
                   whileHover={{ y: -2, borderColor: 'rgba(192,132,252,0.25)' }}
                 >
-                  <span className="text-2xl">{c.icon}</span>
+                  <span>{c.icon}</span>
                   <div>
                     <p className="text-white text-sm font-medium">{c.label}</p>
                     <p className="text-muted-gray text-xs">{c.sub}</p>
@@ -272,10 +322,13 @@ export default function Contact() {
             >
               <div className="flex items-start gap-4">
                 <div
-                  className="w-12 h-12 rounded-2xl flex items-center justify-center text-xl flex-shrink-0"
-                  style={{ background: 'rgba(255,255,255,0.06)' }}
+                  className="w-12 h-12 rounded-2xl flex items-center justify-center flex-shrink-0"
+                  style={{ background: 'rgba(245,215,227,0.08)' }}
                 >
-                  📍
+                  <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.5 7 13 7 13s7-7.5 7-13c0-3.87-3.13-7-7-7Z" stroke="#F5D7E3" strokeWidth="1.4"/>
+                    <circle cx="12" cy="9" r="2.8" stroke="#C084FC" strokeWidth="1.2"/>
+                  </svg>
                 </div>
                 <div>
                   <p className="text-white font-semibold mb-1">Studio Location</p>
@@ -285,11 +338,22 @@ export default function Contact() {
                     Exact address shared after booking confirmation.
                   </p>
                   <div className="flex flex-wrap gap-2 mt-3">
-                    <span className="text-xs px-3 py-1 rounded-full" style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.08)' }}>
-                      🕐 Mon–Sat: 10am–6pm
+                    <span className="text-xs px-3 py-1 rounded-full inline-flex items-center gap-1.5" style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.08)' }}>
+                      <svg className="w-3 h-3 flex-shrink-0" viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="12" r="9" stroke="#C084FC" strokeWidth="1.3"/>
+                        <path d="M12 7v5l3 3" stroke="#F5D7E3" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round"/>
+                      </svg>
+                      Mon–Sat: 10am–6pm
                     </span>
-                    <span className="text-xs px-3 py-1 rounded-full" style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.08)' }}>
-                      🚇 Metro accessible
+                    <span className="text-xs px-3 py-1 rounded-full inline-flex items-center gap-1.5" style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.08)' }}>
+                      <svg className="w-3 h-3 flex-shrink-0" viewBox="0 0 24 24" fill="none">
+                        <rect x="5" y="2" width="14" height="17" rx="4" stroke="#C084FC" strokeWidth="1.3"/>
+                        <path d="M5 10h14" stroke="#F5D7E3" strokeWidth="1.1"/>
+                        <circle cx="8.5" cy="15" r="1.5" fill="#C084FC" opacity="0.7"/>
+                        <circle cx="15.5" cy="15" r="1.5" fill="#C084FC" opacity="0.7"/>
+                        <path d="M8 21l-2-2M16 21l2-2" stroke="#F5D7E3" strokeWidth="1.1" strokeLinecap="round"/>
+                      </svg>
+                      Metro accessible
                     </span>
                   </div>
                 </div>

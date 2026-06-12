@@ -7,32 +7,32 @@ const categories = ['All', 'Chrome', 'Pink Sets', '3D Art', 'Minimal', 'Glam'];
 
 const galleryItems = [
   // Chrome
-  { id: 1, category: 'Chrome', gradient: 'linear-gradient(135deg, #c0c0c0, #e8e8e8, #a0a0a0, #ffffff)', label: 'Silver Chrome', size: 'tall', likes: 284 },
-  { id: 2, category: 'Chrome', gradient: 'linear-gradient(135deg, #b87333, #f5d7e3, #c084fc)', label: 'Rose Gold Chrome', size: 'normal', likes: 431 },
-  { id: 3, category: 'Chrome', gradient: 'linear-gradient(135deg, #4ade80, #60a5fa, #c084fc, #f472b6)', label: 'Holographic Set', size: 'normal', likes: 612 },
-  { id: 4, category: 'Chrome', gradient: 'linear-gradient(135deg, #1a0050, #7c3aed, #c0c0c0)', label: 'Dark Chrome', size: 'wide', likes: 329 },
+  { id: 1, category: 'Chrome', gradient: 'linear-gradient(135deg, #c0c0c0, #e8e8e8, #a0a0a0, #ffffff)', label: 'Silver Chrome', size: 'tall', likes: 284, src: 'https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=400&h=600&fit=crop&q=80' },
+  { id: 2, category: 'Chrome', gradient: 'linear-gradient(135deg, #b87333, #f5d7e3, #c084fc)', label: 'Rose Gold Chrome', size: 'normal', likes: 431, src: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&h=450&fit=crop&q=80' },
+  { id: 3, category: 'Chrome', gradient: 'linear-gradient(135deg, #4ade80, #60a5fa, #c084fc, #f472b6)', label: 'Holographic Set', size: 'normal', likes: 612, src: 'https://images.unsplash.com/photo-1610992015762-45dca7fa3a85?w=400&h=450&fit=crop&q=80' },
+  { id: 4, category: 'Chrome', gradient: 'linear-gradient(135deg, #1a0050, #7c3aed, #c0c0c0)', label: 'Dark Chrome', size: 'wide', likes: 329, src: 'https://images.unsplash.com/photo-1604654894611-6973b376cbde?w=400&h=300&fit=crop&q=80' },
 
   // Pink Sets
-  { id: 5, category: 'Pink Sets', gradient: 'linear-gradient(135deg, #fce7f3, #f9a8d4, #f472b6)', label: 'Bubblegum Pink', size: 'normal', likes: 789 },
-  { id: 6, category: 'Pink Sets', gradient: 'linear-gradient(135deg, #F5D7E3, #E9D5FF, #C084FC)', label: 'Pink Lavender Ombré', size: 'tall', likes: 543 },
-  { id: 7, category: 'Pink Sets', gradient: 'linear-gradient(135deg, #ffe4e6, #fda4af, #be123c)', label: 'Cherry Blossom', size: 'normal', likes: 661 },
-  { id: 8, category: 'Pink Sets', gradient: 'linear-gradient(135deg, #fdf2f8, #f9a8d4, #ec4899, #db2777)', label: 'Hot Pink Gloss', size: 'normal', likes: 475 },
+  { id: 5, category: 'Pink Sets', gradient: 'linear-gradient(135deg, #fce7f3, #f9a8d4, #f472b6)', label: 'Bubblegum Pink', size: 'normal', likes: 789, src: 'https://images.unsplash.com/photo-1607779097040-26e80aa78e66?w=400&h=450&fit=crop&q=80' },
+  { id: 6, category: 'Pink Sets', gradient: 'linear-gradient(135deg, #F5D7E3, #E9D5FF, #C084FC)', label: 'Pink Lavender Ombré', size: 'tall', likes: 543, src: 'https://images.unsplash.com/photo-1619607146034-5a05296c8f9a?w=400&h=600&fit=crop&q=80' },
+  { id: 7, category: 'Pink Sets', gradient: 'linear-gradient(135deg, #ffe4e6, #fda4af, #be123c)', label: 'Cherry Blossom', size: 'normal', likes: 661, src: 'https://images.unsplash.com/photo-1612887390768-fb02affea7a6?w=400&h=450&fit=crop&q=80' },
+  { id: 8, category: 'Pink Sets', gradient: 'linear-gradient(135deg, #fdf2f8, #f9a8d4, #ec4899, #db2777)', label: 'Hot Pink Gloss', size: 'normal', likes: 475, src: 'https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=400&h=450&fit=crop&q=80' },
 
   // 3D Art
-  { id: 9, category: '3D Art', gradient: 'linear-gradient(135deg, #f8f4f0, #f9a8d4, #c084fc)', label: '3D Flower Set', size: 'tall', likes: 912 },
-  { id: 10, category: '3D Art', gradient: 'linear-gradient(135deg, #1a0a2e, #7c3aed, #f472b6)', label: 'Crystal 3D Art', size: 'normal', likes: 834 },
-  { id: 11, category: '3D Art', gradient: 'linear-gradient(135deg, #fff7ed, #fed7aa, #fb923c)', label: 'Floral Gems', size: 'normal', likes: 567 },
+  { id: 9, category: '3D Art', gradient: 'linear-gradient(135deg, #f8f4f0, #f9a8d4, #c084fc)', label: '3D Flower Set', size: 'tall', likes: 912, src: 'https://images.unsplash.com/photo-1736434518489-0eb84070017f?w=400&h=600&fit=crop&q=80' },
+  { id: 10, category: '3D Art', gradient: 'linear-gradient(135deg, #1a0a2e, #7c3aed, #f472b6)', label: 'Crystal 3D Art', size: 'normal', likes: 834, src: 'https://images.unsplash.com/photo-1571290274554-6a2eaa771e5f?w=400&h=450&fit=crop&q=80' },
+  { id: 11, category: '3D Art', gradient: 'linear-gradient(135deg, #fff7ed, #fed7aa, #fb923c)', label: 'Floral Gems', size: 'normal', likes: 567, src: 'https://images.unsplash.com/photo-1604902396830-aca29e19b067?w=400&h=450&fit=crop&q=80' },
 
   // Minimal
-  { id: 12, category: 'Minimal', gradient: 'linear-gradient(135deg, #f8f4f0, #e7e5e4, #d6d3d1)', label: 'Nude Almond', size: 'normal', likes: 398 },
-  { id: 13, category: 'Minimal', gradient: 'linear-gradient(135deg, #0f172a, #1e293b, #334155)', label: 'Black French Tips', size: 'tall', likes: 723 },
-  { id: 14, category: 'Minimal', gradient: 'linear-gradient(135deg, #fefce8, #fef9c3, #fde047)', label: 'Butter Yellow', size: 'normal', likes: 445 },
-  { id: 15, category: 'Minimal', gradient: 'linear-gradient(135deg, #f0fdf4, #bbf7d0, #86efac)', label: 'Soft Mint', size: 'wide', likes: 311 },
+  { id: 12, category: 'Minimal', gradient: 'linear-gradient(135deg, #f8f4f0, #e7e5e4, #d6d3d1)', label: 'Nude Almond', size: 'normal', likes: 398, src: 'https://images.unsplash.com/photo-1688583417770-ff6cc18071dc?w=400&h=450&fit=crop&q=80' },
+  { id: 13, category: 'Minimal', gradient: 'linear-gradient(135deg, #0f172a, #1e293b, #334155)', label: 'Black French Tips', size: 'tall', likes: 723, src: 'https://images.unsplash.com/photo-1618606679166-7f313aa5b26f?w=400&h=600&fit=crop&q=80' },
+  { id: 14, category: 'Minimal', gradient: 'linear-gradient(135deg, #fefce8, #fef9c3, #fde047)', label: 'Butter Yellow', size: 'normal', likes: 445, src: 'https://images.unsplash.com/photo-1599206676335-193c82b13c9e?w=400&h=450&fit=crop&q=80' },
+  { id: 15, category: 'Minimal', gradient: 'linear-gradient(135deg, #f0fdf4, #bbf7d0, #86efac)', label: 'Soft Mint', size: 'wide', likes: 311, src: 'https://images.unsplash.com/photo-1587729927069-ef3b7a5ab9b4?w=400&h=300&fit=crop&q=80' },
 
   // Glam
-  { id: 16, category: 'Glam', gradient: 'linear-gradient(135deg, #1a0a2e, #C084FC, #F5D7E3)', label: 'Purple Glam Set', size: 'tall', likes: 1043 },
-  { id: 17, category: 'Glam', gradient: 'linear-gradient(135deg, #111827, #f59e0b, #fef3c7)', label: 'Gold Drip Glam', size: 'normal', likes: 876 },
-  { id: 18, category: 'Glam', gradient: 'linear-gradient(135deg, #0f172a, #be185d, #f472b6, #fda4af)', label: 'Hot Glam Pink', size: 'normal', likes: 654 },
+  { id: 16, category: 'Glam', gradient: 'linear-gradient(135deg, #1a0a2e, #C084FC, #F5D7E3)', label: 'Purple Glam Set', size: 'tall', likes: 1043, src: 'https://images.unsplash.com/photo-1690749138086-7422f71dc159?w=400&h=600&fit=crop&q=80' },
+  { id: 17, category: 'Glam', gradient: 'linear-gradient(135deg, #111827, #f59e0b, #fef3c7)', label: 'Gold Drip Glam', size: 'normal', likes: 876, src: 'https://images.unsplash.com/photo-1630843599725-32ead7671867?w=400&h=450&fit=crop&q=80' },
+  { id: 18, category: 'Glam', gradient: 'linear-gradient(135deg, #0f172a, #be185d, #f472b6, #fda4af)', label: 'Hot Glam Pink', size: 'normal', likes: 654, src: 'https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=400&h=450&fit=crop&q=80' },
 ];
 
 function GalleryCard({ item, onClick, index }) {
@@ -49,6 +49,17 @@ function GalleryCard({ item, onClick, index }) {
       style={{ background: item.gradient }}
       onClick={() => onClick(item)}
     >
+      {/* Photo */}
+      {item.src && (
+        <img
+          src={item.src}
+          alt={item.label}
+          className="absolute inset-0 w-full h-full object-cover"
+          loading="lazy"
+          onError={(e) => { e.target.style.display = 'none'; }}
+        />
+      )}
+
       {/* Shimmer */}
       <div
         className="absolute inset-0 opacity-20"
@@ -112,6 +123,14 @@ function Lightbox({ item, onClose }) {
         style={{ background: item.gradient }}
       >
         <div className="h-80 relative">
+          {item.src && (
+            <img
+              src={item.src}
+              alt={item.label}
+              className="absolute inset-0 w-full h-full object-cover"
+              onError={(e) => { e.target.style.display = 'none'; }}
+            />
+          )}
           <div
             className="absolute inset-0"
             style={{

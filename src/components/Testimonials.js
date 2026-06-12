@@ -82,15 +82,31 @@ export default function Testimonials() {
   const [hovered, setHovered] = useState(false);
 
   return (
-    <section className="relative py-28 overflow-hidden" style={{ background: '#111115' }}>
-      {/* Background */}
+    <section className="relative py-28 overflow-hidden" style={{ background: '#1d1022' }}>
+      {/* Pink blush orb — center */}
       <div
-        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full pointer-events-none"
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] rounded-full pointer-events-none"
         style={{
-          background: 'radial-gradient(circle, rgba(192,132,252,0.05) 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(245,215,227,0.07) 0%, rgba(192,132,252,0.06) 40%, transparent 70%)',
           filter: 'blur(80px)',
         }}
       />
+      {/* Corner pink accent — top left */}
+      <div
+        className="absolute top-0 left-0 w-80 h-80 rounded-full pointer-events-none"
+        style={{
+          background: 'radial-gradient(circle, rgba(245,215,227,0.08) 0%, transparent 70%)',
+          filter: 'blur(50px)',
+        }}
+      />
+      {/* Abstract wave lines — background */}
+      <div className="absolute inset-x-0 top-8 pointer-events-none" style={{ opacity: 0.04 }}>
+        <svg viewBox="0 0 1440 200" fill="none" preserveAspectRatio="none" style={{ width: '100%', height: '120px' }}>
+          <path d="M0 100 C200 40 400 160 600 100 C800 40 1000 160 1200 100 C1350 60 1400 80 1440 100" stroke="#F5D7E3" strokeWidth="1.5" strokeLinecap="round"/>
+          <path d="M0 120 C200 60 400 180 600 120 C800 60 1000 180 1200 120 C1350 80 1400 100 1440 120" stroke="#C084FC" strokeWidth="1" strokeLinecap="round"/>
+          <path d="M0 80 C200 20 400 140 600 80 C800 20 1000 140 1200 80 C1350 40 1400 60 1440 80" stroke="#F5D7E3" strokeWidth="0.7" strokeLinecap="round"/>
+        </svg>
+      </div>
 
       <div className="max-w-7xl mx-auto px-6">
         {/* Header */}

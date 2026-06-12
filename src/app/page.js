@@ -3,7 +3,7 @@ import Hero from '@/components/Hero';
 import About from '@/components/About';
 import Services from '@/components/Services';
 import Gallery from '@/components/Gallery';
-import Social from '@/components/Social';
+// import Social from '@/components/Social';
 import Booking from '@/components/Booking';
 import Testimonials from '@/components/Testimonials';
 import Contact from '@/components/Contact';
@@ -17,7 +17,7 @@ export default function Home() {
       <About />
       <Services />
       <Gallery />
-      <Social />
+      {/* <Social /> */}
       <Booking />
       <Testimonials />
       <Contact />
